@@ -6,11 +6,27 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXContainerItemProxy section */
+		CE2D07C42F8843DD0079F5A5 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CECAB2B12F863F39008F39D5 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CECAB2B82F863F39008F39D5;
+			remoteInfo = "ios-architecture-patterns";
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
+		CE2D07C02F8843DD0079F5A5 /* ios-architecture-patternsTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "ios-architecture-patternsTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		CECAB2B92F863F39008F39D5 /* ios-architecture-patterns.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "ios-architecture-patterns.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
+		CE2D07C12F8843DD0079F5A5 /* ios-architecture-patternsTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "ios-architecture-patternsTests";
+			sourceTree = "<group>";
+		};
 		CECAB2BB2F863F39008F39D5 /* ios-architecture-patterns */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = "ios-architecture-patterns";
@@ -19,6 +35,13 @@
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		CE2D07BD2F8843DD0079F5A5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		CECAB2B62F863F39008F39D5 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -33,6 +56,7 @@
 			isa = PBXGroup;
 			children = (
 				CECAB2BB2F863F39008F39D5 /* ios-architecture-patterns */,
+				CE2D07C12F8843DD0079F5A5 /* ios-architecture-patternsTests */,
 				CECAB2BA2F863F39008F39D5 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,6 +65,7 @@
 			isa = PBXGroup;
 			children = (
 				CECAB2B92F863F39008F39D5 /* ios-architecture-patterns.app */,
+				CE2D07C02F8843DD0079F5A5 /* ios-architecture-patternsTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -48,6 +73,29 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		CE2D07BF2F8843DD0079F5A5 /* ios-architecture-patternsTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CE2D07C62F8843DD0079F5A5 /* Build configuration list for PBXNativeTarget "ios-architecture-patternsTests" */;
+			buildPhases = (
+				CE2D07BC2F8843DD0079F5A5 /* Sources */,
+				CE2D07BD2F8843DD0079F5A5 /* Frameworks */,
+				CE2D07BE2F8843DD0079F5A5 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CE2D07C52F8843DD0079F5A5 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				CE2D07C12F8843DD0079F5A5 /* ios-architecture-patternsTests */,
+			);
+			name = "ios-architecture-patternsTests";
+			packageProductDependencies = (
+			);
+			productName = "ios-architecture-patternsTests";
+			productReference = CE2D07C02F8843DD0079F5A5 /* ios-architecture-patternsTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 		CECAB2B82F863F39008F39D5 /* ios-architecture-patterns */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = CECAB2C42F863F3C008F39D5 /* Build configuration list for PBXNativeTarget "ios-architecture-patterns" */;
@@ -80,6 +128,10 @@
 				LastSwiftUpdateCheck = 2630;
 				LastUpgradeCheck = 2630;
 				TargetAttributes = {
+					CE2D07BF2F8843DD0079F5A5 = {
+						CreatedOnToolsVersion = 26.3;
+						TestTargetID = CECAB2B82F863F39008F39D5;
+					};
 					CECAB2B82F863F39008F39D5 = {
 						CreatedOnToolsVersion = 26.3;
 					};
@@ -100,11 +152,19 @@
 			projectRoot = "";
 			targets = (
 				CECAB2B82F863F39008F39D5 /* ios-architecture-patterns */,
+				CE2D07BF2F8843DD0079F5A5 /* ios-architecture-patternsTests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		CE2D07BE2F8843DD0079F5A5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		CECAB2B72F863F39008F39D5 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -115,6 +175,13 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		CE2D07BC2F8843DD0079F5A5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		CECAB2B52F863F39008F39D5 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -124,7 +191,57 @@
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXTargetDependency section */
+		CE2D07C52F8843DD0079F5A5 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CECAB2B82F863F39008F39D5 /* ios-architecture-patterns */;
+			targetProxy = CE2D07C42F8843DD0079F5A5 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
 /* Begin XCBuildConfiguration section */
+		CE2D07C72F8843DD0079F5A5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3898G4S9Q7;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.yaroDev.ios-architecture-patternsTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ios-architecture-patterns.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ios-architecture-patterns";
+			};
+			name = Debug;
+		};
+		CE2D07C82F8843DD0079F5A5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3898G4S9Q7;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.yaroDev.ios-architecture-patternsTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ios-architecture-patterns.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ios-architecture-patterns";
+			};
+			name = Release;
+		};
 		CECAB2C22F863F3C008F39D5 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -313,6 +430,15 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		CE2D07C62F8843DD0079F5A5 /* Build configuration list for PBXNativeTarget "ios-architecture-patternsTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CE2D07C72F8843DD0079F5A5 /* Debug */,
+				CE2D07C82F8843DD0079F5A5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		CECAB2B42F863F39008F39D5 /* Build configuration list for PBXProject "ios-architecture-patterns" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
